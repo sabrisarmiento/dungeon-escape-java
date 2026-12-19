@@ -61,7 +61,7 @@ Soy **Sabrina Araceli Sarmiento** y en el grupo estuve a cargo del **Modelo base
 - `Puntaje`, `Ranking` y los *records* de valor del modelo (`Posicion`, `Ubicacion`, `Conexion`, `EventoProgramado`, `Costo`)
 - Los tests unitarios de todo lo anterior
 
-El resto del equipo trabajó en estructuras de datos, generador de laberintos, monstruos y cofres, persistencia y vistas, e integración (ver [Equipo](#equipo)). El detalle de qué hizo cada integrante está en el [informe final](JavaEdition-TP2.pdf)
+El resto del equipo trabajó en estructuras de datos, generador de laberintos, monstruos y cofres, persistencia y vistas, e integración (ver [Equipo](#equipo)). El detalle de qué hizo cada integrante está en el [informe final](docs/JavaEdition-TP2.pdf)
 
 ---
 
@@ -276,7 +276,7 @@ Incluye tests unitarios de estructuras, reglas del juego, generador y validador 
 
 ## Documentación completa
 
-El informe final del trabajo (decisiones de diseño, diagramas de clases, respuestas al cuestionario, manual de usuario, manual del programador y la sección de cada integrante) está en [`JavaEdition-TP2.pdf`](JavaEdition-TP2.pdf).
+El informe final del trabajo (decisiones de diseño, diagramas de clases, respuestas al cuestionario, manual de usuario, manual del programador y la sección de cada integrante) está en [`docs/JavaEdition-TP2.pdf`](docs/JavaEdition-TP2.pdf).
 
 ---
 
