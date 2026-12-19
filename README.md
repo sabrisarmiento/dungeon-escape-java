@@ -109,7 +109,7 @@ git clone <URL-DEL-REPOSITORIO>
 cd <NOMBRE-DEL-REPOSITORIO>
 ```
 
-### 3. Jugar en la ventana gráfica (modo por defecto)
+### 3. Jugar en la ventana gráfica
 
 ```bash
 # Linux / macOS
@@ -121,25 +121,7 @@ gradlew.bat run
 
 Se abre una ventana, elegís **cargar partida** (si hay una guardada) o una **dificultad**, y a jugar
 
-### 4. Jugar por consola
-
-```bash
-./gradlew run --args="--consola"
-```
-
-El tablero se dibuja con caracteres y se juega escribiendo comandos (ver [Controles](#controles))
-
-### 5. Opciones de ejecución
-
-| Opción | Efecto |
-|---|---|
-| `--consola` | Juega por la terminal en lugar de la ventana |
-| `--sin-sonido` | Desactiva música y efectos |
-| `<ruta>` | Ruta a un `configuracion.json` alternativo |
-
-Ejemplo: `./gradlew run --args="--consola --sin-sonido"`
-
-### 6. Archivos que genera el juego
+### 4. Archivos que genera el juego
 
 Se guardan junto a `configuracion.json` (carpeta `app/`):
 
