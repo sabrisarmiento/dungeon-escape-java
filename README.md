@@ -227,13 +227,12 @@ Siguiendo el régimen de la materia, se usa primero la API de Java y las estruct
 Regla central de diseño: **el modelo no sabe cómo se dibuja, cómo suena ni cómo se guarda.** Las fronteras con el exterior son interfaces:
 
 ```
-                     ┌─────────────────────┐
-  GeneradorDeLaberinto ──▶│       MODELO        │◀── Vista (BMP / ventana)
-  (propio o ajeno)       │ Mazmorra · Mundo ·  │◀── Sonido (detector externo)
-                         │ Plano · Heroe ·     │
-  Persistencia (JSON) ──▶│ Agenda · Monstruo · │
-                         │ Cofre               │
-                     └─────────────────────┘
+                          ┌───────────────────────────┐
+  GeneradorDeLaberinto -->|          MODELO           |<-- Vista (BMP / ventana)
+  (propio o ajeno)        | Mazmorra · Mundo · Plano  |<-- Sonido (detector externo)
+                          | Heroe · Agenda            |
+  Persistencia (JSON)  -->| Monstruo · Cofre          |
+                          └───────────────────────────┘
 ```
 
 ```
