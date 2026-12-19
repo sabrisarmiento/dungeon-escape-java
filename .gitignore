@@ -5,6 +5,9 @@ app/build/
 bin/
 out/
 *.class
+partida.json
+ranking.json
+salida/
 
 # IntelliJ IDEA
 .idea/
